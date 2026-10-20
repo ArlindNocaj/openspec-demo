@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: pagination
+
+## Purpose
+
+Enable users to progressively load more search results without losing context while tracking the number displayed against the total available.
+
+## Requirements
 
 ### Requirement: User can load more search results
 

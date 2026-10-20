@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: not-found
+
+## Purpose
+
+Provide a dedicated 404 page for unmatched routes with a link back to search instead of an empty screen.
+
+## Requirements
 
 ### Requirement: Unknown routes show a 404 page
 

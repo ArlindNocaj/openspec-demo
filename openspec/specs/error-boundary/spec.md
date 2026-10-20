@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: error-boundary
+
+## Purpose
+
+Prevent blank screens from unexpected render errors through global and route-level React Error Boundaries that provide recovery controls.
+
+## Requirements
 
 ### Requirement: Render errors are caught and show a recovery UI
 

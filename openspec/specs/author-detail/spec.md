@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: author-detail
+
+## Purpose
+
+Enable users to explore an author's photo, biography, dates, and works on a dedicated page linked from book details.
+
+## Requirements
 
 ### Requirement: User can view author details
 

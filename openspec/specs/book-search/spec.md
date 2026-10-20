@@ -1,5 +1,11 @@
 # Capability: book-search
 
+## Purpose
+
+Enable users to discover books through full-text Open Library searches with cover images, titles, authors, and publication years displayed in a responsive results grid.
+
+## Requirements
+
 ### Requirement: User can search books by query
 
 The system SHALL provide a search input on the home page that accepts a free-text query. When the user submits the query (via Enter key or search button), the system SHALL fetch matching books from the Open Library API and display them in a grid. Results SHALL be loaded progressively — the first 20 results are shown immediately, with additional pages loadable via the "Load more" button. Results order SHALL be controlled by the active sort selection (relevance, newest, oldest).

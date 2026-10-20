@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: e2e-tests
+
+## Purpose
+
+Prevent regressions with deterministic Playwright end-to-end tests covering book search, pagination, search filters, book details, and author details using mocked API responses.
+
+## Requirements
 
 ### Requirement: Book search flow is tested e2e
 
