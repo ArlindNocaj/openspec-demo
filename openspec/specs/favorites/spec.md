@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: favorites
+
+## Purpose
+
+Enable users to curate a personal collection of favorite books from cards or detail pages and retain it locally across visits without an account.
+
+## Requirements
 
 ### Requirement: User can toggle a book as favorite
 

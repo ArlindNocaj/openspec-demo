@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: search-filters
+
+## Purpose
+
+Enable users to sort search results by relevance, newest, or oldest with a persisted selection that resets pagination when changed.
+
+## Requirements
 
 ### Requirement: User can sort search results
 

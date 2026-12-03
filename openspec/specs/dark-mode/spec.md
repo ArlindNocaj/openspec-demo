@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: dark-mode
+
+## Purpose
+
+Provide light and dark themes that respect system settings and persist the user's manual preference for a comfortable viewing experience.
+
+## Requirements
 
 ### Requirement: User can toggle between Light and Dark themes
 

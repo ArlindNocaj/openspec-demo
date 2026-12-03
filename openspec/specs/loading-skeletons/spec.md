@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: loading-skeletons
+
+## Purpose
+
+Provide animated placeholders that preserve page layouts during asynchronous data fetching and give users smoother visual loading feedback.
+
+## Requirements
 
 ### Requirement: Loading states use visual skeletons
 

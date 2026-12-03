@@ -1,4 +1,10 @@
-## ADDED Requirements
+# Capability: subject-browse
+
+## Purpose
+
+Enable users to discover books by topic through clickable subject tags and dedicated subject pages displaying a grid of works.
+
+## Requirements
 
 ### Requirement: User can browse books by subject
 

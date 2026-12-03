@@ -1,5 +1,11 @@
 # Capability: book-detail
 
+## Purpose
+
+Enable users to explore a book's full description, cover, subjects, and author information on a dedicated detail page.
+
+## Requirements
+
 ### Requirement: User can view full book details
 
 The system SHALL provide a detail page at `/works/:workId` that fetches and displays the full work data from the Open Library API. The page SHALL show a loading state while fetching and an error state if the request fails.
